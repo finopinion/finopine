@@ -71,6 +71,20 @@
       "queuedAt": "2026-11-27T22:13:21.782Z"
     },
     {
+      "link": "https://www.bankofengland.co.uk/news/2026/october/bank-of-england-sets-out-approach-to-tokenised-collateral-in-central-clearing",
+      "title": "Bank of England sets out approach to tokenised collateral in central clearing",
+      "publisher": "Bank of England",
+      "jurisdiction": "uk",
+      "summary": "The Bank of England has today launched a consultation supporting central counterparties (CCPs) acceptance of tokenised forms of eligible collateral.",
+      "at": "2026-10-29T10:00:00.000Z",
+      "score": 6,
+      "corroboration": 0,
+      "why": "New regulatory consultation supporting central counterparties accepting tokenised collateral.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-11-29T02:56:54.048Z"
+    },
+    {
       "link": "https://www.finextra.com/newsarticle/48793/geordie-shore-star-sentenced-for-promoting-high-risk-investments-on-social-media?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "Geordie Shore star sentenced for promoting high-risk investments on social media",
       "publisher": "Finextra",
@@ -323,20 +337,6 @@
       "queuedAt": "2026-11-27T22:13:21.782Z"
     },
     {
-      "link": "https://www.abc.net.au/news/2026-11-21/trump-vows-tax-companies-building-data-centres-overseas/107412162",
-      "title": "Trump vows 'tremendous tax' on companies building data centres abroad",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "US President Donald Trump says he is \"not allowing data centres to go into other countries\", so that America can win the AI fight against China.",
-      "at": "2026-11-20T20:27:15.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Proposed tax policy targeting US companies building overseas data centres.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-20T23:52:04.503Z"
-    },
-    {
       "link": "https://www.abc.net.au/news/2026-11-23/hydrogen-company-hysata-cuts-jobs-after-49m-grant/107410440",
       "title": "Hydrogen energy company cuts staff two months after $49m federal grant",
       "publisher": "ABC News",
@@ -449,5 +449,5 @@
       "queuedAt": "2026-11-26T12:06:10.915Z"
     }
   ],
-  "updated": "2026-11-27T22:13:21.783Z"
+  "updated": "2026-11-29T02:56:54.049Z"
 }
