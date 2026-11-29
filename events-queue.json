@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "link": "https://www.bankofengland.co.uk/news/2026/october/regulators-unveil-plans-to-simplify-senior-manager-and-certification-regime",
-      "title": "Regulators unveil plans to simplify Senior Manager and Certification Regime",
-      "publisher": "Bank of England",
-      "jurisdiction": "uk",
-      "summary": "The number of financial services roles required to face enhanced checks from regulators will fall significantly under proposals that will support growth.",
-      "at": "2026-10-22T20:00:00.000Z",
-      "score": 6,
-      "corroboration": 0,
-      "why": "UK regulators propose significantly easing Senior Managers and Certification Regime checks to support growth.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-22T09:33:31.576Z"
-    },
-    {
       "link": "https://www.finextra.com/newsarticle/48798/payoneer-scores-preliminarily-occ-approval-for-stablecoin-bank?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "Payoneer scores preliminarily OCC approval for stablecoin bank",
       "publisher": "Finextra",
@@ -447,7 +433,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-11-26T12:06:10.915Z"
+    },
+    {
+      "link": "https://thefintechtimes.com/revolut-becomes-new-zealands-first-digital-bank-with-seventh-licence/",
+      "title": "Revolut Becomes New Zealand&#8217;s First Digital Bank with Seventh Licence",
+      "publisher": "The Fintech Times",
+      "jurisdiction": "auto",
+      "summary": "The Reserve Bank of New Zealand has registered Revolut as a bank, its fifth new licence in 2026, backed by a NZ$120m local investment The post Revolut Becomes New Zealand&#8217;s First Digital Bank with Seventh Licence appeared first on The Fintech Times .",
+      "at": "2026-11-29T08:01:27.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Revolut granted banking licence by RBNZ, becoming New Zealand's first digital bank.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-11-29T11:44:36.297Z"
     }
   ],
-  "updated": "2026-11-29T02:56:54.049Z"
+  "updated": "2026-11-29T11:44:36.297Z"
 }
