@@ -323,20 +323,6 @@
       "queuedAt": "2026-11-27T22:13:21.782Z"
     },
     {
-      "link": "https://www.abc.net.au/news/2026-11-23/hydrogen-company-hysata-cuts-jobs-after-49m-grant/107410440",
-      "title": "Hydrogen energy company cuts staff two months after $49m federal grant",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "Two months after receiving a grant to expand into commercial manufacturing, a move expected to create 40 new jobs, Port Kembla company Hysata cuts 17 staff.",
-      "at": "2026-11-22T22:43:15.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Company cuts jobs just two months after receiving a $49m federal grant intended to create positions.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-23T02:59:04.405Z"
-    },
-    {
       "link": "https://thefintechtimes.com/uk-national-wealth-fund-argets-defence-tech-as-budget-capital-flows/",
       "title": "UK National Wealth Fund Targets Defence Tech as Budget Capital Flows",
       "publisher": "The Fintech Times",
@@ -449,5 +435,5 @@
       "queuedAt": "2026-11-29T11:44:36.297Z"
     }
   ],
-  "updated": "2026-11-29T11:44:36.297Z"
+  "updated": "2026-11-30T03:39:22.373Z"
 }
