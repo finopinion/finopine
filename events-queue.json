@@ -71,32 +71,18 @@
       "queuedAt": "2026-11-29T02:56:54.048Z"
     },
     {
-      "link": "https://www.finextra.com/newsarticle/48793/geordie-shore-star-sentenced-for-promoting-high-risk-investments-on-social-media?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "Geordie Shore star sentenced for promoting high-risk investments on social media",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "A UK reality TV star and a &#39;finfluencer&#39; have been sentenced and fined for illegally promoting an unauthorised foreign exchange trading scheme on social media.",
-      "at": "2026-11-20T16:08:00.000Z",
-      "score": 2,
+      "link": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+      "title": "Bank of England statement: Bank Sepah International Plc",
+      "publisher": "Bank of England",
+      "jurisdiction": "uk",
+      "summary": "Statement from the Bank of England on Bank Sepah International Plc",
+      "at": "2026-11-30T09:30:00.000Z",
+      "score": 6,
       "corroboration": 0,
-      "why": "Court sentencing following regulator prosecution of finfluencer for illegal forex promotion.",
+      "why": "BoE issued a specific regulatory statement regarding Bank Sepah International.",
       "urgency": "medium",
       "judgedBy": "gemini",
-      "queuedAt": "2026-11-23T06:53:23.573Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48789/jpmorgan-visa-and-mastercard-say-hackers-leaked-customer-emails?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "JPMorgan, Visa and Mastercard say hackers leaked customer emails",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "JPMorgan Chase, Visa and Mastercard have confirmed that some customer data, including emails, were exposed in cyberattacks on third-party vendors.",
-      "at": "2026-11-19T20:17:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Data breach exposing customer emails across major financial institutions via third-party vendor.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-23T06:53:23.573Z"
+      "queuedAt": "2026-11-30T13:17:19.660Z"
     },
     {
       "link": "https://www.finextra.com/newsarticle/48801/adyen-co-ceo-van-der-does-retires?utm_medium=rssfinextra utm_source=finextrafeed",
@@ -433,7 +419,35 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-11-29T11:44:36.297Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194",
+      "title": "House prices post steepest fall in at least 40 years",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "Australia's biggest downturn in property prices in records dating back to the 1980s has hit, and economists and real estate agents expect further house price falls into next year.",
+      "at": "2026-11-30T13:01:18.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Property prices suffer steepest decline in over 40 years of recordkeeping.",
+      "urgency": "high",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-11-30T13:17:19.660Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-11-30/asic-warns-ai-cold-calls-target-superannuation-funds/107442534",
+      "title": "Telemarketers using AI bots to target super, ASIC warns",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "AI-generated calls could allow telemarketers to make large volumes of calls \"quickly and cheaply\", according to the corporate watchdog.",
+      "at": "2026-11-30T06:18:52.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Corporate regulator issues warning on AI telemarketing targeting superannuation funds.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-11-30T13:17:19.661Z"
     }
   ],
-  "updated": "2026-11-30T03:39:22.373Z"
+  "updated": "2026-11-30T13:17:19.661Z"
 }
