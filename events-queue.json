@@ -71,32 +71,18 @@
       "queuedAt": "2026-11-30T13:17:19.660Z"
     },
     {
-      "link": "https://www.finextra.com/newsarticle/48805/jp-morgan-hsbc-and-stonex-pilot-digital-gold-trades?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "JP Morgan, HSBC and StoneX pilot digital gold trades",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "HSBC, JP Morgan and StoneX have carried out the first live trades of fractions of physical gold bars, using it as collateral in legally binding wholesale market transaction.",
-      "at": "2026-11-24T15:29:00.000Z",
-      "score": 2,
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "publisher": "US Federal Reserve",
+      "jurisdiction": "us",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, the Federal Reserve’s instant payments infrastructure",
+      "at": "2026-12-01T21:00:00.000Z",
+      "score": 5,
       "corroboration": 0,
-      "why": "First live trade using fractional digital gold as wholesale collateral among major banks.",
+      "why": "New finalized rule expanding intermediary access to FedNow instant payments.",
       "urgency": "medium",
       "judgedBy": "gemini",
-      "queuedAt": "2026-11-24T19:40:30.102Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48807/as-metas-muse-arrives-in-the-uk-fca-issues-agentic-ai-warning-to-tech-firms?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "As Meta&#39;s Muse arrives in the UK, FCA issues agentic AI warning to tech firms",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "On the day that Meta&#39;s Muse launched in the UK, the Financial Conduct Authority has warned technology companies and social media platforms that AI agents offering money-related services could face regulatory scrutiny.",
-      "at": "2026-11-24T19:48:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "FCA warns tech platforms that agentic AI financial tools face existing regulatory scrutiny.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-24T23:12:33.676Z"
+      "queuedAt": "2026-12-01T23:37:26.995Z"
     },
     {
       "link": "https://www.finextra.com/newsarticle/48816/fincen-takes-some-systems-offline-after-suspected-cyber-attack?utm_medium=rssfinextra utm_source=finextrafeed",
@@ -267,20 +253,6 @@
       "queuedAt": "2026-11-30T21:38:56.479Z"
     },
     {
-      "link": "https://www.abc.net.au/news/2026-11-25/huawei-convicted-us-trial-deception-trade-secrets/107423640",
-      "title": "US court convicts Huawei for deceiving banks about Iran dealings",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "US authorities have long claimed the Chinese tech giant poses national security risks.",
-      "at": "2026-11-24T21:09:13.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Major criminal conviction against Huawei for bank fraud and deceiving financial institutions.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-24T23:12:33.676Z"
-    },
-    {
       "link": "https://www.abc.net.au/news/2026-11-25/abs-october-cpi-inflation-rises-year-/107424668",
       "title": "Inflation rises more than expected in 'RBA's worst nightmare'",
       "publisher": "ABC News",
@@ -377,7 +349,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-11-30T13:17:19.661Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556",
+      "title": "Breaking: Legendary investor Warren Buffett dies aged 96",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "Warren Buffett, a US philanthropist and one of the best known-investors in the world, has died aged 96.",
+      "at": "2026-12-01T23:20:47.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Death of iconic investor with massive implications for markets and Berkshire Hathaway.",
+      "urgency": "high",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-01T23:37:26.995Z"
     }
   ],
-  "updated": "2026-12-01T11:06:47.654Z"
+  "updated": "2026-12-01T23:37:26.995Z"
 }
