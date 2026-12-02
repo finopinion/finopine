@@ -15,20 +15,6 @@
       "queuedAt": "2026-12-02T06:04:46.794Z"
     },
     {
-      "link": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
-      "title": "Regulators implement growth-friendly securitisation reforms",
-      "publisher": "Bank of England",
-      "jurisdiction": "uk",
-      "summary": "The Prudential Regulation Authority and Financial Conduct Authority have today published revised rules designed to support securitisation’s contribution to economic growth.",
-      "at": "2026-11-25T10:00:00.000Z",
-      "score": 6,
-      "corroboration": 0,
-      "why": "UK regulators published revised securitisation rules to support economic growth.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-25T18:49:05.104Z"
-    },
-    {
       "link": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
       "title": "Bank of Canada raises the policy rate by 25 basis points to 2½%",
       "publisher": "Bank of Canada",
@@ -83,48 +69,6 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-01T23:37:26.995Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48816/fincen-takes-some-systems-offline-after-suspected-cyber-attack?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "FinCEN takes some systems offline after suspected cyber attack",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "The US Treasury’s Financial Crimes Enforcement Network (FinCEN) took some of its systems offline after a cybersecurity incident.",
-      "at": "2026-11-25T18:16:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "US financial crimes regulator took systems offline following a suspected cyber attack.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-25T18:49:05.104Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48814/utah-drops-criminal-charges-after-kalshi-exits-state?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "Utah drops criminal charges after Kalshi exits state",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "Utah has dropped criminal charges against Kalshi and its co-founders after the prediction market suspended operations in the state.",
-      "at": "2026-11-25T15:32:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Utah dropped criminal charges against prediction market Kalshi following its state exit.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-25T18:49:05.104Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48809/south-korea-proposes-new-stablecoin-rules-for-local-bank-issuance?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "South Korea proposes new stablecoin rules for local bank issuance",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "South Korea’s financial regulator has announced new stablecoin rules that will allow local banks to issue won-pegged stablecoins.",
-      "at": "2026-11-25T11:10:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "South Korea announced new regulatory rules allowing local banks to issue stablecoins.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-25T18:49:05.104Z"
     },
     {
       "link": "https://www.finextra.com/newsarticle/48817/california-hits-bnpl-lender-afterpay-with-27m-penalty?utm_medium=rssfinextra utm_source=finextrafeed",
@@ -281,6 +225,20 @@
       "queuedAt": "2026-12-02T17:45:30.035Z"
     },
     {
+      "link": "https://www.finextra.com/newsarticle/48845/moneysupermarket-brings-financial-services-to-dots-in-chatgpt-for-uk-launch?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "OpenAI is rolling out its dots personal AI agents to ChatGPT Plus users in the UK, with comparison site MoneySuperMarket onboard as its financial services launch partner.",
+      "at": "2026-12-02T15:22:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "Major fintech integration launch with OpenAI AI agents.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-02T21:02:59.955Z"
+    },
+    {
       "link": "https://www.abc.net.au/news/2026-11-26/corporate-regulator-asic-sues-aig-failing-to-manage-complaints/107398204",
       "title": "Breaking: Insurance giant AIG sued by corporate regulator over complaints handling",
       "publisher": "ABC News",
@@ -365,5 +323,5 @@
       "queuedAt": "2026-12-01T23:37:26.995Z"
     }
   ],
-  "updated": "2026-12-02T17:45:30.035Z"
+  "updated": "2026-12-02T21:02:59.956Z"
 }
