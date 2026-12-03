@@ -71,20 +71,6 @@
       "queuedAt": "2026-12-01T23:37:26.995Z"
     },
     {
-      "link": "https://www.finextra.com/newsarticle/48817/california-hits-bnpl-lender-afterpay-with-27m-penalty?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "California hits BNPL lender Afterpay with $2.7m penalty",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "The California Department of Financial Protection and Innovation (DFPI) has hit BNPL provider Afterpay with a $2.68 million penalty for illegally failing to do ability-to-repay underwriting while making loans to new customers.",
-      "at": "2026-11-26T00:01:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "California penalises Afterpay $2.7m over illegal BNPL underwriting practices.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-26T02:43:09.097Z"
-    },
-    {
       "link": "https://www.finextra.com/newsarticle/48821/ny-attorney-general-wins-14bn-judgement-against-crypto-scammers?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "NY Attorney General wins $1.4bn judgement against crypto scammers",
       "publisher": "Finextra",
@@ -239,20 +225,6 @@
       "queuedAt": "2026-12-02T21:02:59.955Z"
     },
     {
-      "link": "https://www.abc.net.au/news/2026-11-26/corporate-regulator-asic-sues-aig-failing-to-manage-complaints/107398204",
-      "title": "Breaking: Insurance giant AIG sued by corporate regulator over complaints handling",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "The corporate regulator alleges the company mishandled more than 500 cases and automated the use of the word \"complexity\" in files to explain delays.",
-      "at": "2026-11-26T04:06:54.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "ASIC sues insurance giant AIG over systemic automated complaints handling delays.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-26T04:19:26.910Z"
-    },
-    {
       "link": "https://www.abc.net.au/news/2026-11-26/landmark-dee-why-blacktown-projects-missing-unit-deposits-sydney/107431556",
       "title": "Hundreds of Sydney apartment buyers see $24m in deposits vanish",
       "publisher": "ABC News",
@@ -323,5 +295,5 @@
       "queuedAt": "2026-12-01T23:37:26.995Z"
     }
   ],
-  "updated": "2026-12-02T21:02:59.956Z"
+  "updated": "2026-12-03T10:34:43.052Z"
 }
