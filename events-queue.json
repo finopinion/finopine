@@ -225,20 +225,6 @@
       "queuedAt": "2026-12-02T21:02:59.955Z"
     },
     {
-      "link": "https://www.abc.net.au/news/2026-11-26/landmark-dee-why-blacktown-projects-missing-unit-deposits-sydney/107431556",
-      "title": "Hundreds of Sydney apartment buyers see $24m in deposits vanish",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "Almost 300 home buyers were waiting to get the keys to their newly-built apartments in Sydney's Dee Why and Blacktown.",
-      "at": "2026-11-26T08:23:51.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Loss of $24m in off-the-plan deposits represents a major consumer housing finance failure.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-26T12:06:10.915Z"
-    },
-    {
       "link": "https://thefintechtimes.com/revolut-becomes-new-zealands-first-digital-bank-with-seventh-licence/",
       "title": "Revolut Becomes New Zealand&#8217;s First Digital Bank with Seventh Licence",
       "publisher": "The Fintech Times",
@@ -295,5 +281,5 @@
       "queuedAt": "2026-12-01T23:37:26.995Z"
     }
   ],
-  "updated": "2026-12-03T10:34:43.052Z"
+  "updated": "2026-12-03T16:04:46.226Z"
 }
