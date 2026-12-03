@@ -71,34 +71,6 @@
       "queuedAt": "2026-12-01T23:37:26.995Z"
     },
     {
-      "link": "https://www.finextra.com/newsarticle/48821/ny-attorney-general-wins-14bn-judgement-against-crypto-scammers?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "NY Attorney General wins $1.4bn judgement against crypto scammers",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "The founders of cryptocurrency trading company NovaTechFx have been ordered by a US court to pay $1.37 billion for defrauding hundreds of thousands of investors worldwide through a crypto Ponzi scheme that targeted Haitian communities.",
-      "at": "2026-11-26T13:59:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Significant $1.37 billion court judgment against major crypto Ponzi scheme.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-26T21:27:16.430Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48820/client-data-leaked-in-zodia-custody-security-breach---reuters?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "Client data leaked in Zodia Custody security breach - Reuters",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "Standard Chartered’s cryptocurrency custody firm was hit by a cyber attack earlier this week, compromising customer and employee data.",
-      "at": "2026-11-26T11:55:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Material security breach compromising client data at Standard Chartered's crypto custodian.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-26T21:27:16.430Z"
-    },
-    {
       "link": "https://www.finextra.com/newsarticle/48826/binance-withdrawals-back-online-after-63-bn-loss-in-cyberattack?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "Binance withdrawals back online after $6.3 bn loss in cyberattack",
       "publisher": "Finextra",
@@ -295,5 +267,5 @@
       "queuedAt": "2026-12-01T23:37:26.995Z"
     }
   ],
-  "updated": "2026-12-03T20:56:56.640Z"
+  "updated": "2026-12-03T21:43:04.561Z"
 }
