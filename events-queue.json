@@ -251,7 +251,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-05T11:41:20.194Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292",
+      "title": "Reserve bank fears risk of a private credit-led crisis are rising",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "In a heavily redacted 153-page document obtained by the ABC, the Reserve Bank has highlighted its concerns about threats posed by private credit.",
+      "at": "2026-12-05T18:00:00.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Revealed central bank documents highlight growing systemic financial stability risks from private credit.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-05T20:11:15.176Z"
     }
   ],
-  "updated": "2026-12-05T11:41:20.194Z"
+  "updated": "2026-12-05T20:11:15.176Z"
 }
