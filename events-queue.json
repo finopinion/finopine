@@ -15,20 +15,6 @@
       "queuedAt": "2026-12-02T06:04:46.794Z"
     },
     {
-      "link": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
-      "title": "Bank of Canada raises the policy rate by 25 basis points to 2½%",
-      "publisher": "Bank of Canada",
-      "jurisdiction": "ca",
-      "summary": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.5%, with the Bank Rate at 2.75% and the deposit rate at 2.45%.",
-      "at": "2026-10-28T09:47:20.000Z",
-      "score": 6,
-      "corroboration": 0,
-      "why": "Bank of Canada raises benchmark interest rate by 25 basis points to 2.5%.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-27T22:13:21.782Z"
-    },
-    {
       "link": "https://www.bankofengland.co.uk/news/2026/october/bank-of-england-sets-out-approach-to-tokenised-collateral-in-central-clearing",
       "title": "Bank of England sets out approach to tokenised collateral in central clearing",
       "publisher": "Bank of England",
@@ -83,20 +69,6 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-01T23:37:26.995Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48831/intermex-sues-western-union-over-merger-agreement-termination?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "Intermex sues Western Union over merger agreement termination",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "Intermex is suing Western Union to enforce the terms of a $500 million merger agreement that the latter abandoned in the face of regulatory conditions.",
-      "at": "2026-11-27T18:10:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Intermex files lawsuit against Western Union over broken $500M merger agreement.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-11-27T22:13:21.782Z"
     },
     {
       "link": "https://www.finextra.com/newsarticle/48834/ghana-limits-bank-withdrawals-after-agent-swarm-cyber-attacks-on-banks?utm_medium=rssfinextra utm_source=finextrafeed",
@@ -265,7 +237,21 @@
       "urgency": "high",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-01T23:37:26.995Z"
+    },
+    {
+      "link": "https://sifted.eu/articles/starling-bank-ceo-raman-bhatia-quits-reports/",
+      "title": "Starling Bank CEO to step down after just two years, reports say",
+      "publisher": "Sifted",
+      "jurisdiction": "auto",
+      "summary": "",
+      "at": "2026-11-04T17:06:13.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Unexpected departure of a major UK neobank CEO after a short tenure.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-05T11:41:20.194Z"
     }
   ],
-  "updated": "2026-12-04T21:36:36.612Z"
+  "updated": "2026-12-05T11:41:20.194Z"
 }
