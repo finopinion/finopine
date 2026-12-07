@@ -71,6 +71,34 @@
       "queuedAt": "2026-12-06T11:40:18.952Z"
     },
     {
+      "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+      "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+      "publisher": "Bank of England",
+      "jurisdiction": "uk",
+      "summary": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+      "at": "2026-12-07T08:30:00.000Z",
+      "score": 6,
+      "corroboration": 0,
+      "why": "Regulators set out a new joint roadmap to transform UK wholesale markets using tokenisation.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-07T12:57:00.091Z"
+    },
+    {
+      "link": "https://www.bankofengland.co.uk/news/2026/october/regulatory-thresholds-set-to-shift-to-automatic-increases",
+      "title": "Regulatory thresholds set to shift to automatic increases",
+      "publisher": "Bank of England",
+      "jurisdiction": "uk",
+      "summary": "Proportionality is set to be improved for firms as over 100 regulatory thresholds could be automatically increased periodically.",
+      "at": "2026-10-07T09:00:00.000Z",
+      "score": 6,
+      "corroboration": 0,
+      "why": "New regulatory policy mechanism shifting over 100 thresholds to automatic periodic increases.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-07T12:57:00.091Z"
+    },
+    {
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "publisher": "US Federal Reserve",
@@ -281,5 +309,5 @@
       "queuedAt": "2026-12-07T02:27:32.995Z"
     }
   ],
-  "updated": "2026-12-07T03:47:12.986Z"
+  "updated": "2026-12-07T12:57:00.092Z"
 }
