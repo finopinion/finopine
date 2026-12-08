@@ -307,7 +307,35 @@
       "urgency": "high",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-07T02:27:32.995Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-08/northern-minerals-investors-with-china-links-face-court-action/107475358",
+      "title": "China-linked mining investors sued by Australia amid security concerns",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "Four China-linked investors in Northern Minerals, a key player in the Australian rare earths industry, will face Federal Court action over allegations they failed to follow a government order to sell their shares.",
+      "at": "2026-12-08T07:39:57.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Enforcement action against investors on security grounds.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-08T07:55:24.439Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-08/albemarle-to-shut-down-kemerton-lithium-refinery-permanently/107474170",
+      "title": "Jobs gone permanently as US lithium giant shutters WA refinery",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "Albemarle announces it will permanently shut its Kemerton lithium refinery in WA's South West, with restructuring expected to cost the company more than $3.5 billion.",
+      "at": "2026-12-08T03:50:16.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Major refinery closure and massive restructuring costs.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-08T07:55:24.439Z"
     }
   ],
-  "updated": "2026-12-08T03:06:00.155Z"
+  "updated": "2026-12-08T07:55:24.439Z"
 }
