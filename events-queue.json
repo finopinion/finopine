@@ -267,6 +267,34 @@
       "queuedAt": "2026-12-08T14:06:04.524Z"
     },
     {
+      "link": "https://www.finextra.com/newsarticle/48871/payward-secure-conditional-approval-for-national-trust-bank-charter?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "Payward secure conditional approval for national trust bank charter",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "Payward, the parent company of crypto exchange Kraken, has been granted conditional approval from the Office of the Comptroller of the Currency to charter a digital assets-focused national bank.",
+      "at": "2026-12-08T14:55:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "OCC grants Kraken parent conditional approval for digital assets national trust bank charter.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-08T20:51:50.930Z"
+    },
+    {
+      "link": "https://www.finextra.com/newsarticle/48870/us-state-department-payment-system-hacked?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "US State Department payment system hacked",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "The US State Department took an overseas payments system for American diplomats offline two weeks ago in the wake of a cyberattack.",
+      "at": "2026-12-08T14:11:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "US State Department overseas payment system taken offline following cyberattack.",
+      "urgency": "high",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-08T20:51:50.930Z"
+    },
+    {
       "link": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556",
       "title": "Breaking: Legendary investor Warren Buffett dies aged 96",
       "publisher": "ABC News",
@@ -351,5 +379,5 @@
       "queuedAt": "2026-12-08T07:55:24.439Z"
     }
   ],
-  "updated": "2026-12-08T14:06:04.524Z"
+  "updated": "2026-12-08T20:51:50.930Z"
 }
