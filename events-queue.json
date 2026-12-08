@@ -253,6 +253,20 @@
       "queuedAt": "2026-12-08T02:56:52.180Z"
     },
     {
+      "link": "https://www.finextra.com/newsarticle/48868/digital-asset-clearing-house-cleartoken-wins-bofe-authorisation?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "Digital asset clearing house ClearToken wins BofE authorisation",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "ClearToken, a London-based clearing house for global digital assets, has become authorised by the Bank of England as the first new central counterparty in over a decade.",
+      "at": "2026-12-08T08:00:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "Bank of England authorises ClearToken as the first new central counterparty in over a decade.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-08T14:06:04.524Z"
+    },
+    {
       "link": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556",
       "title": "Breaking: Legendary investor Warren Buffett dies aged 96",
       "publisher": "ABC News",
@@ -337,5 +351,5 @@
       "queuedAt": "2026-12-08T07:55:24.439Z"
     }
   ],
-  "updated": "2026-12-08T07:55:24.439Z"
+  "updated": "2026-12-08T14:06:04.524Z"
 }
