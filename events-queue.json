@@ -211,6 +211,48 @@
       "queuedAt": "2026-12-04T21:36:36.612Z"
     },
     {
+      "link": "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "Metro Bank business customers shut out of accounts for several days",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "Metro Bank says that it has finally fixed an outage that saw thousands of business customers locked out their accounts for several days.",
+      "at": "2026-12-07T18:54:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "Major multi-day outage locked thousands of Metro Bank business customers out of accounts.",
+      "urgency": "high",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-08T02:56:52.180Z"
+    },
+    {
+      "link": "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "Canada&#39;s Interac hit by AI-assisted security incident",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "Canadian payments network Interac says that it has suffered an AI-assisted data security incident .",
+      "at": "2026-12-07T15:29:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "Major Canadian payments network Interac hit by AI-assisted security incident.",
+      "urgency": "high",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-08T02:56:52.180Z"
+    },
+    {
+      "link": "https://www.finextra.com/newsarticle/48862/uk-sets-2028-target-for-tokenised-market-rules?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "UK sets 2028 target for tokenised market rules",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "The UK has developed a roadmap to introduce a regulatory regime for tokenisation in wholesale markets by 2028 in a move authorities say could add tens of billions of pounds to the country&#39;s GDP.",
+      "at": "2026-12-07T13:58:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "UK authorities set roadmap and 2028 target for wholesale market tokenisation regulatory regime.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-08T02:56:52.180Z"
+    },
+    {
       "link": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556",
       "title": "Breaking: Legendary investor Warren Buffett dies aged 96",
       "publisher": "ABC News",
@@ -267,5 +309,5 @@
       "queuedAt": "2026-12-07T02:27:32.995Z"
     }
   ],
-  "updated": "2026-12-07T22:10:33.538Z"
+  "updated": "2026-12-08T02:56:52.180Z"
 }
