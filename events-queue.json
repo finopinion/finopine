@@ -99,20 +99,6 @@
       "queuedAt": "2026-12-07T22:10:33.538Z"
     },
     {
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "publisher": "US Federal Reserve",
-      "jurisdiction": "us",
-      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, the Federal Reserve’s instant payments infrastructure",
-      "at": "2026-12-01T21:00:00.000Z",
-      "score": 5,
-      "corroboration": 0,
-      "why": "New finalized rule expanding intermediary access to FedNow instant payments.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-01T23:37:26.995Z"
-    },
-    {
       "link": "https://www.finextra.com/newsarticle/48847/uk-government-backs-ofcom-plan-to-hold-big-tech-accountable-for-scam-adverts?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "UK government backs Ofcom plan to hold Big Tech accountable for scam adverts",
       "publisher": "Finextra",
@@ -295,20 +281,6 @@
       "queuedAt": "2026-12-08T20:51:50.930Z"
     },
     {
-      "link": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556",
-      "title": "Breaking: Legendary investor Warren Buffett dies aged 96",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "Warren Buffett, a US philanthropist and one of the best known-investors in the world, has died aged 96.",
-      "at": "2026-12-01T23:20:47.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Death of iconic investor with massive implications for markets and Berkshire Hathaway.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-01T23:37:26.995Z"
-    },
-    {
       "link": "https://sifted.eu/articles/starling-bank-ceo-raman-bhatia-quits-reports/",
       "title": "Starling Bank CEO to step down after just two years, reports say",
       "publisher": "Sifted",
@@ -379,5 +351,5 @@
       "queuedAt": "2026-12-08T07:55:24.439Z"
     }
   ],
-  "updated": "2026-12-08T20:51:50.930Z"
+  "updated": "2026-12-09T00:14:47.141Z"
 }
