@@ -349,7 +349,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-08T07:55:24.439Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+      "title": "Cyber attack behind NAB online banking outage",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "A distributed denial-of-service attack caused NAB's online banking outage, while two other big four banks successfully headed off similar attacks, the ABC understands.",
+      "at": "2026-12-09T06:44:35.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Cyber attack causes online banking outage at major bank NAB.",
+      "urgency": "high",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-09T12:29:32.293Z"
     }
   ],
-  "updated": "2026-12-09T07:01:04.577Z"
+  "updated": "2026-12-09T12:29:32.293Z"
 }
