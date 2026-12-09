@@ -99,48 +99,6 @@
       "queuedAt": "2026-12-09T07:01:04.577Z"
     },
     {
-      "link": "https://www.finextra.com/newsarticle/48847/uk-government-backs-ofcom-plan-to-hold-big-tech-accountable-for-scam-adverts?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "UK government backs Ofcom plan to hold Big Tech accountable for scam adverts",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "The UK government has given its backing to new rules requiring tech companies to improve their detection and prevention of financial scams on their social media platforms.",
-      "at": "2026-12-02T16:15:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "UK government backs new rules forcing tech companies to prevent financial scam ads on social platforms.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-02T17:45:30.035Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48843/ai-minister-advises-brits-to-open-second-bank-account-in-case-of-cyber-shutdown?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "AI minister advises Brits to open second bank account in case of cyber shutdown",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "Brits should consider opening a second bank account to help protect against the risk of artificial intelligence-powered cyber attacks, says the UK&#39;s AI minister.",
-      "at": "2026-12-02T14:10:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Minister gives unusual advice for citizens to hold backup bank accounts against AI cyber threats.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-02T17:45:30.035Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48845/moneysupermarket-brings-financial-services-to-dots-in-chatgpt-for-uk-launch?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "OpenAI is rolling out its dots personal AI agents to ChatGPT Plus users in the UK, with comparison site MoneySuperMarket onboard as its financial services launch partner.",
-      "at": "2026-12-02T15:22:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Major fintech integration launch with OpenAI AI agents.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-02T21:02:59.955Z"
-    },
-    {
       "link": "https://www.finextra.com/newsarticle/48850/us-governments-cryptography-warning-sends-bitcoin-crashing?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "US government&#39;s cryptography warning sends bitcoin crashing",
       "publisher": "Finextra",
@@ -365,5 +323,5 @@
       "queuedAt": "2026-12-09T12:29:32.293Z"
     }
   ],
-  "updated": "2026-12-09T12:29:32.293Z"
+  "updated": "2026-12-09T23:41:09.518Z"
 }
