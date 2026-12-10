@@ -349,7 +349,21 @@
       "urgency": "high",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-09T12:29:32.293Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
+      "title": "Banks, super funds and insurers called to emergency cyber attack briefing",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "The banking regulator and the corporate watchdog call corporations together for an urgent meeting to protect consumers from a wave of cyber attacks.",
+      "at": "2026-12-10T03:15:57.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Regulators call an emergency sector-wide briefing in response to a wave of cyber attacks.",
+      "urgency": "high",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-10T04:24:54.690Z"
     }
   ],
-  "updated": "2026-12-10T04:00:08.294Z"
+  "updated": "2026-12-10T04:24:54.690Z"
 }
