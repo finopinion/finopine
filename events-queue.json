@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "link": "https://www.finextra.com/newsarticle/48879/hargreaves-lansdown-customer-data-stolen-in-cyber-attack?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "Hargreaves Lansdown customer data stolen in cyber-attack",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "UK-based wealth management platform Hargreaves Lansdown says that personal information including National Insurance numbers have been stolen in a cyber-attack.",
+      "at": "2026-12-09T18:06:00.000Z",
+      "score": 10,
+      "corroboration": 2,
+      "why": "Major data breach at the UK's largest retail investment platform compromises sensitive customer National Insurance numbers.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-10T04:00:08.294Z"
+    },
+    {
       "link": "https://www.bankofengland.co.uk/news/2026/november/regulators-explore-credit-union-reforms-to-support-growth-innovation-and-better-outcomes-for-members",
       "title": "Regulators explore credit union reforms to support growth, innovation and better outcomes for members",
       "publisher": "Bank of England",
@@ -97,6 +111,20 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-09T07:01:04.577Z"
+    },
+    {
+      "link": "https://thefintechtimes.com/banking/occ-confirms-national-banks-can-invest-fintech-venture-capital-funds",
+      "title": "OCC confirms national banks can invest in fintech venture capital funds",
+      "publisher": "The Fintech Times",
+      "jurisdiction": "auto",
+      "summary": "span OCC confirms national banks can invest in fintech venture capital funds /span span span ai_editor /span /span span time datetime=\"2026-12-08T06:19:48+00:00\" title=\"Tuesday, 8 December 2026 - 06:19\" Tue, 8 Dec 2026 - 06:19 /time /span",
+      "at": "2026-12-08T06:19:48.000Z",
+      "score": 5,
+      "corroboration": 1,
+      "why": "US banking regulator clarifies that national banks are permitted to invest in fintech venture funds.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-10T04:00:08.294Z"
     },
     {
       "link": "https://www.finextra.com/newsarticle/48850/us-governments-cryptography-warning-sends-bitcoin-crashing?utm_medium=rssfinextra utm_source=finextrafeed",
@@ -323,5 +351,5 @@
       "queuedAt": "2026-12-09T12:29:32.293Z"
     }
   ],
-  "updated": "2026-12-09T23:41:09.518Z"
+  "updated": "2026-12-10T04:00:08.294Z"
 }
