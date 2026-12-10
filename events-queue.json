@@ -127,6 +127,20 @@
       "queuedAt": "2026-12-10T04:00:08.294Z"
     },
     {
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "publisher": "US Federal Reserve",
+      "jurisdiction": "us",
+      "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "at": "2026-12-10T16:45:00.000Z",
+      "score": 5,
+      "corroboration": 0,
+      "why": "Final rules issued altering bank regulatory capital frameworks.",
+      "urgency": "high",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-10T19:25:03.752Z"
+    },
+    {
       "link": "https://www.finextra.com/newsarticle/48850/us-governments-cryptography-warning-sends-bitcoin-crashing?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "US government&#39;s cryptography warning sends bitcoin crashing",
       "publisher": "Finextra",
@@ -365,5 +379,5 @@
       "queuedAt": "2026-12-10T04:24:54.690Z"
     }
   ],
-  "updated": "2026-12-10T10:41:14.057Z"
+  "updated": "2026-12-10T19:25:03.752Z"
 }
