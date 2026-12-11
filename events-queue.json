@@ -113,6 +113,20 @@
       "queuedAt": "2026-12-09T07:01:04.577Z"
     },
     {
+      "link": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+      "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+      "publisher": "Bank of England",
+      "jurisdiction": "uk",
+      "summary": "The Prudential Regulation Authority (PRA) has today finalised new rules designed to support the safe, long-term use of funded reinsurance, by better reflecting its risks on UK life insurers’ balance sheets.",
+      "at": "2026-12-11T10:00:00.000Z",
+      "score": 6,
+      "corroboration": 0,
+      "why": "PRA finalised new rules governing UK life insurers' use of funded reinsurance.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-11T10:03:00.194Z"
+    },
+    {
       "link": "https://thefintechtimes.com/banking/occ-confirms-national-banks-can-invest-fintech-venture-capital-funds",
       "title": "OCC confirms national banks can invest in fintech venture capital funds",
       "publisher": "The Fintech Times",
@@ -379,5 +393,5 @@
       "queuedAt": "2026-12-10T04:24:54.690Z"
     }
   ],
-  "updated": "2026-12-11T06:43:20.416Z"
+  "updated": "2026-12-11T10:03:00.195Z"
 }
