@@ -15,20 +15,6 @@
       "queuedAt": "2026-12-10T04:00:08.294Z"
     },
     {
-      "link": "https://www.bankofengland.co.uk/news/2026/november/regulators-explore-credit-union-reforms-to-support-growth-innovation-and-better-outcomes-for-members",
-      "title": "Regulators explore credit union reforms to support growth, innovation and better outcomes for members",
-      "publisher": "Bank of England",
-      "jurisdiction": "uk",
-      "summary": "Credit unions could benefit from several ideas put forward today by the Prudential Regulation Authority and Financial Conduct Authority aimed at helping the sector grow, innovate and meet the changing needs of their members.",
-      "at": "2026-11-03T10:00:00.000Z",
-      "score": 6,
-      "corroboration": 0,
-      "why": "UK regulators propose credit union policy reforms to support sector growth and innovation.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-04T10:34:05.092Z"
-    },
-    {
       "link": "https://www.rba.gov.au/media-releases/2026/mr-26-31.html",
       "title": "Designation of Prosegur Australia Pty Ltd under the Cash Distribution Framework Act 2026",
       "publisher": "Reserve Bank of Australia",
@@ -153,20 +139,6 @@
       "urgency": "high",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-10T19:25:03.752Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "Fed finalises rule for FedNow cross-border payments",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "The US Federal Reserve has finalised a rule that will enable participants in its FedNow real-time payments system to make cross-border transfers.",
-      "at": "2026-12-04T00:01:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Federal Reserve finalizes rule allowing FedNow participants to facilitate cross-border transfers.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-04T10:34:05.092Z"
     },
     {
       "link": "https://www.finextra.com/newsarticle/48855/occ-clears-banks-to-invest-in-fintech-focused-vcs?utm_medium=rssfinextra utm_source=finextrafeed",
@@ -393,5 +365,5 @@
       "queuedAt": "2026-12-10T04:24:54.690Z"
     }
   ],
-  "updated": "2026-12-11T10:03:00.195Z"
+  "updated": "2026-12-11T11:42:53.589Z"
 }
