@@ -141,20 +141,6 @@
       "queuedAt": "2026-12-10T19:25:03.752Z"
     },
     {
-      "link": "https://www.finextra.com/newsarticle/48850/us-governments-cryptography-warning-sends-bitcoin-crashing?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "US government&#39;s cryptography warning sends bitcoin crashing",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "Bitcoin&#39;s price tumbled by more than 10% to a two-year low on Wednesday after US authorities and tech giants warned that frontier-AI model advances pose a threat to current cryptography.",
-      "at": "2026-12-03T14:06:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "US government warning on AI threat to cryptography triggers major Bitcoin market crash.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-03T20:56:56.640Z"
-    },
-    {
       "link": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "Fed finalises rule for FedNow cross-border payments",
       "publisher": "Finextra",
@@ -281,6 +267,20 @@
       "queuedAt": "2026-12-08T20:51:50.930Z"
     },
     {
+      "link": "https://www.finextra.com/newsarticle/48883/eu-states-and-parliament-reach-digital-euro-agreement?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "EU states and parliament reach digital euro agreement",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "EU states and the European Parliament have reached political agreement on the creation of the digital euro, paving the way for a 2029 launch.",
+      "at": "2026-12-10T14:30:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "Key legislative breakthrough securing political agreement for a digital euro.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-11T01:54:19.414Z"
+    },
+    {
       "link": "https://sifted.eu/articles/starling-bank-ceo-raman-bhatia-quits-reports/",
       "title": "Starling Bank CEO to step down after just two years, reports say",
       "publisher": "Sifted",
@@ -379,5 +379,5 @@
       "queuedAt": "2026-12-10T04:24:54.690Z"
     }
   ],
-  "updated": "2026-12-10T19:25:03.752Z"
+  "updated": "2026-12-11T01:54:19.414Z"
 }
