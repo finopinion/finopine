@@ -141,34 +141,6 @@
       "queuedAt": "2026-12-10T19:25:03.752Z"
     },
     {
-      "link": "https://www.finextra.com/newsarticle/48855/occ-clears-banks-to-invest-in-fintech-focused-vcs?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "OCC clears banks to invest in fintech-focused VCs",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "The Office of the Comptroller of the Currency has given banks the authority to invest in fintech-focused venture capital funds.",
-      "at": "2026-12-04T14:17:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "OCC grants banks new regulatory authority to invest in fintech VCs.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-04T17:20:04.449Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "HSBC has paused all non-mandatory technology work until the end of the year, ordering its entire tech workforce to focus on cyber-resilience amid growing concerns about the rise of AI-powered attacks and cryptographic weaknesses.",
-      "at": "2026-12-04T19:35:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Major global bank abruptly freezes non-mandatory tech projects, redirecting entire tech workforce to cyber defense.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-04T21:36:36.612Z"
-    },
-    {
       "link": "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "Metro Bank business customers shut out of accounts for several days",
       "publisher": "Finextra",
@@ -265,6 +237,34 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-11T01:54:19.414Z"
+    },
+    {
+      "link": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "BNPL provider Affirm gets FDIC approval to establish a bank",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "Buy now, pay later provider Affirm has received regulatory approval for an industrial bank charter.",
+      "at": "2026-12-11T15:56:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "Major BNPL provider receives FDIC approval for an industrial bank charter.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-12T01:50:37.443Z"
+    },
+    {
+      "link": "https://www.finextra.com/pressarticle/111946/fdic-board-approves-final-rule-implementing-genius-act?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "FDIC board approves final rule implementing Genius Act",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "The Federal Deposit Insurance Corporation (FDIC) Board of Directors today approved a final rule to implement requirements of the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act).",
+      "at": "2026-12-11T13:14:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "FDIC approves a final rule implementing stablecoin regulation under the GENIUS Act.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-12T01:50:37.443Z"
     },
     {
       "link": "https://sifted.eu/articles/starling-bank-ceo-raman-bhatia-quits-reports/",
@@ -365,5 +365,5 @@
       "queuedAt": "2026-12-10T04:24:54.690Z"
     }
   ],
-  "updated": "2026-12-11T11:42:53.589Z"
+  "updated": "2026-12-12T01:50:37.443Z"
 }
