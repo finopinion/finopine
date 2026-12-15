@@ -15,48 +15,6 @@
       "queuedAt": "2026-12-10T04:00:08.294Z"
     },
     {
-      "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-      "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
-      "publisher": "Bank of England",
-      "jurisdiction": "uk",
-      "summary": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
-      "at": "2026-12-07T08:30:00.000Z",
-      "score": 6,
-      "corroboration": 0,
-      "why": "Regulators set out a new joint roadmap to transform UK wholesale markets using tokenisation.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-07T12:57:00.091Z"
-    },
-    {
-      "link": "https://www.bankofengland.co.uk/news/2026/october/regulatory-thresholds-set-to-shift-to-automatic-increases",
-      "title": "Regulatory thresholds set to shift to automatic increases",
-      "publisher": "Bank of England",
-      "jurisdiction": "uk",
-      "summary": "Proportionality is set to be improved for firms as over 100 regulatory thresholds could be automatically increased periodically.",
-      "at": "2026-10-07T09:00:00.000Z",
-      "score": 6,
-      "corroboration": 0,
-      "why": "New regulatory policy mechanism shifting over 100 thresholds to automatic periodic increases.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-07T12:57:00.091Z"
-    },
-    {
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-      "title": "Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
-      "publisher": "Bank of England",
-      "jurisdiction": "uk",
-      "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "at": "2026-11-05T12:00:00.000Z",
-      "score": 6,
-      "corroboration": 0,
-      "why": "Central bank rate decision increasing Bank Rate to 4%.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-07T22:10:33.538Z"
-    },
-    {
       "link": "https://www.rba.gov.au/media-releases/2026/mr-26-34.html",
       "title": "Review of Payments System Regulation – Issues Prioritisation Paper",
       "publisher": "Reserve Bank of Australia",
@@ -111,48 +69,6 @@
       "urgency": "high",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-10T19:25:03.752Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "Metro Bank business customers shut out of accounts for several days",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "Metro Bank says that it has finally fixed an outage that saw thousands of business customers locked out their accounts for several days.",
-      "at": "2026-12-07T18:54:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Major multi-day outage locked thousands of Metro Bank business customers out of accounts.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-08T02:56:52.180Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "Canada&#39;s Interac hit by AI-assisted security incident",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "Canadian payments network Interac says that it has suffered an AI-assisted data security incident .",
-      "at": "2026-12-07T15:29:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Major Canadian payments network Interac hit by AI-assisted security incident.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-08T02:56:52.180Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48862/uk-sets-2028-target-for-tokenised-market-rules?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "UK sets 2028 target for tokenised market rules",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "The UK has developed a roadmap to introduce a regulatory regime for tokenisation in wholesale markets by 2028 in a move authorities say could add tens of billions of pounds to the country&#39;s GDP.",
-      "at": "2026-12-07T13:58:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "UK authorities set roadmap and 2028 target for wholesale market tokenisation regulatory regime.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-08T02:56:52.180Z"
     },
     {
       "link": "https://www.finextra.com/newsarticle/48868/digital-asset-clearing-house-cleartoken-wins-bofe-authorisation?utm_medium=rssfinextra utm_source=finextrafeed",
@@ -337,5 +253,5 @@
       "queuedAt": "2026-12-14T10:08:08.937Z"
     }
   ],
-  "updated": "2026-12-14T10:08:08.937Z"
+  "updated": "2026-12-15T05:35:28.960Z"
 }
