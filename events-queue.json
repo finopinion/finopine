@@ -127,6 +127,20 @@
       "queuedAt": "2026-12-16T03:56:00.589Z"
     },
     {
+      "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "MetLife confirms data breach",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "MetLife is the latest in string of financial services firms to confirm that it has suffered a data breach that has left some information exposed.",
+      "at": "2026-12-15T15:37:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "Data breach confirmation at a major financial services firm.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-16T05:46:54.708Z"
+    },
+    {
       "link": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
       "title": "Cyber attack behind NAB online banking outage",
       "publisher": "ABC News",
@@ -197,5 +211,5 @@
       "queuedAt": "2026-12-14T10:08:08.937Z"
     }
   ],
-  "updated": "2026-12-16T03:56:00.589Z"
+  "updated": "2026-12-16T05:46:54.708Z"
 }
