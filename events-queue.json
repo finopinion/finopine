@@ -209,7 +209,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-14T10:08:08.937Z"
+    },
+    {
+      "link": "https://sifted.eu/articles/starling-founder-anne-boden-plots-new-ai-powered-bank/",
+      "title": "Starling founder Anne Boden plots new AI-powered bank",
+      "publisher": "Sifted",
+      "jurisdiction": "auto",
+      "summary": "",
+      "at": "2026-11-15T16:33:09.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Prominent fintech founder building a new AI-powered banking venture.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-16T06:45:12.317Z"
     }
   ],
-  "updated": "2026-12-16T05:46:54.708Z"
+  "updated": "2026-12-16T06:45:12.318Z"
 }
