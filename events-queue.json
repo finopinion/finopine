@@ -265,7 +265,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-17T12:44:28.017Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+      "title": "Coles' November breach believed to be first known AI-assisted hack",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
+      "at": "2026-12-17T18:00:00.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Unreported scope of Coles cyber attack revealed to be first known AI-assisted hack.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-17T18:34:39.177Z"
     }
   ],
-  "updated": "2026-12-17T18:17:06.570Z"
+  "updated": "2026-12-17T18:34:39.177Z"
 }
