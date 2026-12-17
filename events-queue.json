@@ -113,6 +113,20 @@
       "queuedAt": "2026-12-16T05:46:54.708Z"
     },
     {
+      "link": "https://www.finextra.com/newsarticle/48911/robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "Robinhood files for OCC national trust bank charter in crypto custody move",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "Trading app Robinhood is the latest fintech to file an application with the US ​Office of the Comptroller of ‌the Currency to establish a national trust bank.",
+      "at": "2026-12-17T14:21:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "Major fintech formally applying for a federal OCC trust bank charter for crypto custody.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-17T15:22:05.983Z"
+    },
+    {
       "link": "https://www.abc.net.au/news/2026-12-14/woolworths-cyber-hack-wa-fresh-produce-growers-impacted/107496642",
       "title": "Fruit piles up at Perth's biggest market as Woolworths hack bites",
       "publisher": "ABC News",
@@ -225,5 +239,5 @@
       "queuedAt": "2026-12-17T12:44:28.017Z"
     }
   ],
-  "updated": "2026-12-17T12:44:28.017Z"
+  "updated": "2026-12-17T15:22:05.983Z"
 }
