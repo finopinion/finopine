@@ -209,7 +209,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-17T05:24:50.647Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778",
+      "title": "Chinese state-owned grain company fined for illegal Australian wheat trading",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "Chinese food company COFCO has been fined $15 million by the Federal Court for Australian wheat market manipulation in 2022.",
+      "at": "2026-12-17T05:34:49.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Significant court enforcement action against a major firm for commodity market manipulation.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-17T12:44:28.017Z"
     }
   ],
-  "updated": "2026-12-17T05:24:50.647Z"
+  "updated": "2026-12-17T12:44:28.017Z"
 }
