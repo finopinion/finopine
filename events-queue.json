@@ -43,6 +43,20 @@
       "queuedAt": "2026-12-10T19:25:03.752Z"
     },
     {
+      "link": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/",
+      "title": "DOJ blasts JPMorgan, other banks in debanking report",
+      "publisher": "Banking Dive",
+      "jurisdiction": "us",
+      "summary": "figure div img src=\"https://imgproxy.divecdn.com/DgClhMJZo7MLI_KkfhaJH7A-KXc-KkWa5E8cO7XaoC4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ET0pfMl9rb1BpdVBpLmpwZw==.webp\"/ /div /figure p JPMorgan chose to close accounts connected to Donald Trump one day after he left office, the report found. But D.C. rsquo;s U.S. attorney said the bank didn rsquo;t break any laws. /p",
+      "at": "2026-12-17T17:21:36.000Z",
+      "score": 5,
+      "corroboration": 1,
+      "why": "DOJ issues report blasting JPMorgan and major banks over debanking practices.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-17T18:17:06.570Z"
+    },
+    {
       "link": "https://www.finextra.com/newsarticle/48883/eu-states-and-parliament-reach-digital-euro-agreement?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "EU states and parliament reach digital euro agreement",
       "publisher": "Finextra",
@@ -125,6 +139,20 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-17T15:22:05.983Z"
+    },
+    {
+      "link": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "Revolut launches credit cards in the UK",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "Revolut has launched its first credit cards in the UK as it continues its assault on traditional high street lenders.",
+      "at": "2026-12-17T15:53:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "Major fintech Revolut expands into consumer lending with UK credit card launch.",
+      "urgency": "low",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-17T18:17:06.570Z"
     },
     {
       "link": "https://www.abc.net.au/news/2026-12-14/woolworths-cyber-hack-wa-fresh-produce-growers-impacted/107496642",
@@ -239,5 +267,5 @@
       "queuedAt": "2026-12-17T12:44:28.017Z"
     }
   ],
-  "updated": "2026-12-17T15:22:05.983Z"
+  "updated": "2026-12-17T18:17:06.570Z"
 }
