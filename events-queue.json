@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "link": "https://www.finextra.com/newsarticle/48879/hargreaves-lansdown-customer-data-stolen-in-cyber-attack?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "Hargreaves Lansdown customer data stolen in cyber-attack",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "UK-based wealth management platform Hargreaves Lansdown says that personal information including National Insurance numbers have been stolen in a cyber-attack.",
-      "at": "2026-12-09T18:06:00.000Z",
-      "score": 10,
-      "corroboration": 2,
-      "why": "Major data breach at the UK's largest retail investment platform compromises sensitive customer National Insurance numbers.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-10T04:00:08.294Z"
-    },
-    {
       "link": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
       "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
       "publisher": "Bank of England",
@@ -41,20 +27,6 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-16T21:52:27.050Z"
-    },
-    {
-      "link": "https://thefintechtimes.com/banking/occ-confirms-national-banks-can-invest-fintech-venture-capital-funds",
-      "title": "OCC confirms national banks can invest in fintech venture capital funds",
-      "publisher": "The Fintech Times",
-      "jurisdiction": "auto",
-      "summary": "span OCC confirms national banks can invest in fintech venture capital funds /span span span ai_editor /span /span span time datetime=\"2026-12-08T06:19:48+00:00\" title=\"Tuesday, 8 December 2026 - 06:19\" Tue, 8 Dec 2026 - 06:19 /time /span",
-      "at": "2026-12-08T06:19:48.000Z",
-      "score": 5,
-      "corroboration": 1,
-      "why": "US banking regulator clarifies that national banks are permitted to invest in fintech venture funds.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-10T04:00:08.294Z"
     },
     {
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
@@ -141,20 +113,6 @@
       "queuedAt": "2026-12-16T05:46:54.708Z"
     },
     {
-      "link": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
-      "title": "Banks, super funds and insurers called to emergency cyber attack briefing",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "The banking regulator and the corporate watchdog call corporations together for an urgent meeting to protect consumers from a wave of cyber attacks.",
-      "at": "2026-12-10T03:15:57.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Regulators call an emergency sector-wide briefing in response to a wave of cyber attacks.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-10T04:24:54.690Z"
-    },
-    {
       "link": "https://www.abc.net.au/news/2026-12-14/woolworths-cyber-hack-wa-fresh-produce-growers-impacted/107496642",
       "title": "Fruit piles up at Perth's biggest market as Woolworths hack bites",
       "publisher": "ABC News",
@@ -223,7 +181,35 @@
       "urgency": "high",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-16T10:02:59.994Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
+      "title": "Consumers see red as power networks get green light for 'EV charger tax'",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "A key energy regulator has ruled in favour of letting poles-and-wires companies charge all households for EV chargers whether they drive one or not.",
+      "at": "2026-12-17T04:12:14.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "New regulatory determination shifting EV network costs onto all household energy bills.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-17T05:24:50.647Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
+      "title": "Breaking: David Jones's receivers to close more Australian stores",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "After already announcing 19 of its 38 stores would close, David Jones is now going to shutter more of its department stores across Australia.",
+      "at": "2026-12-17T03:52:52.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Significant escalation of store closures by receivers managing a major national retailer.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-17T05:24:50.647Z"
     }
   ],
-  "updated": "2026-12-17T02:41:23.548Z"
+  "updated": "2026-12-17T05:24:50.647Z"
 }
