@@ -15,6 +15,20 @@
       "queuedAt": "2026-12-16T21:52:27.050Z"
     },
     {
+      "link": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
+      "title": "Cyber resilience guidance consultation and AI and quantum effective practices",
+      "publisher": "Bank of England",
+      "jurisdiction": "uk",
+      "summary": "UK’s financial regulators are proposing a new guidance to help financial services firms prepare for and recover from cyber incidents as threats grow.",
+      "at": "2026-11-19T08:00:00.000Z",
+      "score": 6,
+      "corroboration": 0,
+      "why": "New regulatory consultation proposing cyber resilience and AI guidance for financial services firms.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-19T22:53:22.774Z"
+    },
+    {
       "link": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/",
       "title": "DOJ blasts JPMorgan, other banks in debanking report",
       "publisher": "Banking Dive",
@@ -41,34 +55,6 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-17T22:42:38.714Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "BNPL provider Affirm gets FDIC approval to establish a bank",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "Buy now, pay later provider Affirm has received regulatory approval for an industrial bank charter.",
-      "at": "2026-12-11T15:56:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Major BNPL provider receives FDIC approval for an industrial bank charter.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-12T01:50:37.443Z"
-    },
-    {
-      "link": "https://www.finextra.com/pressarticle/111946/fdic-board-approves-final-rule-implementing-genius-act?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "FDIC board approves final rule implementing Genius Act",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "The Federal Deposit Insurance Corporation (FDIC) Board of Directors today approved a final rule to implement requirements of the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act).",
-      "at": "2026-12-11T13:14:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "FDIC approves a final rule implementing stablecoin regulation under the GENIUS Act.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-12T01:50:37.443Z"
     },
     {
       "link": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud?utm_medium=rssfinextra utm_source=finextrafeed",
@@ -281,5 +267,5 @@
       "queuedAt": "2026-12-17T18:34:39.177Z"
     }
   ],
-  "updated": "2026-12-18T18:17:00.155Z"
+  "updated": "2026-12-19T22:53:22.774Z"
 }
