@@ -57,6 +57,20 @@
       "queuedAt": "2026-12-17T22:42:38.714Z"
     },
     {
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "publisher": "US Federal Reserve",
+      "jurisdiction": "us",
+      "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "at": "2026-12-21T21:00:00.000Z",
+      "score": 5,
+      "corroboration": 0,
+      "why": "Fed maintains capital requirements for large banks at 2026 levels through 2027 pending final rules.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-21T21:34:20.810Z"
+    },
+    {
       "link": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "European Parliament approves new payment rules to protect against fraud",
       "publisher": "Finextra",
@@ -239,5 +253,5 @@
       "queuedAt": "2026-12-21T04:54:31.734Z"
     }
   ],
-  "updated": "2026-12-21T18:08:43.942Z"
+  "updated": "2026-12-21T21:34:20.810Z"
 }
