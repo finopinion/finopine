@@ -141,48 +141,6 @@
       "queuedAt": "2026-12-18T18:17:00.155Z"
     },
     {
-      "link": "https://www.abc.net.au/news/2026-12-14/woolworths-cyber-hack-wa-fresh-produce-growers-impacted/107496642",
-      "title": "Fruit piles up at Perth's biggest market as Woolworths hack bites",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "The Woolworths hack has left some fruits in oversupply, as the ripple effects of the cyber attack are keenly felt by fresh produce growers.",
-      "at": "2026-12-14T08:08:48.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Major supply chain and financial disruption from cyber attack.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-14T10:08:08.937Z"
-    },
-    {
-      "link": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898",
-      "title": "Woolworths shares tumble as financial fallout of cyber attack mounts",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "Retail giant Woolworths tumbles on the share market as the company starts to count the financial cost of a highly disruptive cyber attack.",
-      "at": "2026-12-14T07:46:12.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Significant market impact on major listed retailer.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-14T10:08:08.937Z"
-    },
-    {
-      "link": "https://www.abc.net.au/news/2026-12-14/bowdens-silver-mine-near-mudgee-rejected-by-ipc/107484404",
-      "title": "Mine plan rejected for potentially 'irreversible' risks to human health",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "The Independent Planning Commission rejects an application to develop the Bowdens Silver Mine near Mudgee, finding the project could have potentially \"irreversible\" impacts on human health.",
-      "at": "2026-12-14T07:21:36.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Major regulatory rejection with significant economic and sector impact.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-14T10:08:08.937Z"
-    },
-    {
       "link": "https://sifted.eu/articles/starling-founder-anne-boden-plots-new-ai-powered-bank/",
       "title": "Starling founder Anne Boden plots new AI-powered bank",
       "publisher": "Sifted",
@@ -281,5 +239,5 @@
       "queuedAt": "2026-12-21T04:54:31.734Z"
     }
   ],
-  "updated": "2026-12-21T04:54:31.734Z"
+  "updated": "2026-12-21T18:08:43.942Z"
 }
