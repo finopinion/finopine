@@ -265,7 +265,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-17T18:34:39.177Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-21/ndis-owners-banned-after-investigation/107513748",
+      "title": "Couple banned after trying to hide their ownership of NDIS business",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "The pair, who racked up millions of dollars of debts from multiple NDIS businesses, have been banned by regulators.",
+      "at": "2026-12-21T03:08:35.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Regulator enforcement action and ban involving significant NDIS business debts.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-21T04:54:31.734Z"
     }
   ],
-  "updated": "2026-12-21T01:29:39.325Z"
+  "updated": "2026-12-21T04:54:31.734Z"
 }
