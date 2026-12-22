@@ -29,6 +29,20 @@
       "queuedAt": "2026-12-19T22:53:22.774Z"
     },
     {
+      "link": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+      "title": "Bank of England statement: Persia International Bank Plc",
+      "publisher": "Bank of England",
+      "jurisdiction": "uk",
+      "summary": "Statement from the Bank of England",
+      "at": "2026-12-22T09:10:00.000Z",
+      "score": 6,
+      "corroboration": 0,
+      "why": "Bank of England issued a specific regulatory statement regarding Persia International Bank.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-22T16:06:26.472Z"
+    },
+    {
       "link": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/",
       "title": "DOJ blasts JPMorgan, other banks in debanking report",
       "publisher": "Banking Dive",
@@ -295,5 +309,5 @@
       "queuedAt": "2026-12-22T11:18:00.152Z"
     }
   ],
-  "updated": "2026-12-22T11:18:00.152Z"
+  "updated": "2026-12-22T16:06:26.472Z"
 }
