@@ -155,6 +155,20 @@
       "queuedAt": "2026-12-18T18:17:00.155Z"
     },
     {
+      "link": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "MoonPay launches MoonPay Cards, offering stablecoin payments",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, has announced MoonPay Cards, adding card programs to its stablecoin products for businesses.",
+      "at": "2026-12-22T09:00:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "New fintech product launch entering the stablecoin card market.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-22T11:18:00.152Z"
+    },
+    {
       "link": "https://sifted.eu/articles/starling-founder-anne-boden-plots-new-ai-powered-bank/",
       "title": "Starling founder Anne Boden plots new AI-powered bank",
       "publisher": "Sifted",
@@ -251,7 +265,35 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-21T04:54:31.734Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-22/coles-wins-appeal-to-overturn-accc-decision-blocking-outback-sup/107529160",
+      "title": "Coles wins over ACCC on plans for Australia's biggest outback city",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "Supermarket giant Coles has won a landmark legal challenge before the Australian Competition Tribunal, paving the way for a new development in the country's biggest outback city.",
+      "at": "2026-12-22T09:04:09.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Landmark tribunal legal victory altering major commercial development.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-22T11:18:00.152Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/rural/2026-12-22/perfection-fresh-to-pay12-million-for-vegetable-cartel/107528654",
+      "title": "Court slaps vegetable supplier with $12m fine after 'egregious' cartel conduct",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "One of Australia's largest vegetable wholesalers Perfection Fresh has been fined $12 million for fixing the price of broccoli, cauliflower and iceberg lettuce supplied to supermarket Aldi.",
+      "at": "2026-12-22T05:54:28.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Major enforcement action resulting in a significant $12m cartel fine.",
+      "urgency": "high",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-22T11:18:00.152Z"
     }
   ],
-  "updated": "2026-12-22T03:27:37.569Z"
+  "updated": "2026-12-22T11:18:00.152Z"
 }
