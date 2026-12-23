@@ -99,20 +99,6 @@
       "queuedAt": "2026-12-21T21:34:20.810Z"
     },
     {
-      "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "MetLife confirms data breach",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "MetLife is the latest in string of financial services firms to confirm that it has suffered a data breach that has left some information exposed.",
-      "at": "2026-12-15T15:37:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Data breach confirmation at a major financial services firm.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-16T05:46:54.708Z"
-    },
-    {
       "link": "https://www.finextra.com/newsarticle/48911/robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "Robinhood files for OCC national trust bank charter in crypto custody move",
       "publisher": "Finextra",
@@ -181,34 +167,6 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-22T11:18:00.152Z"
-    },
-    {
-      "link": "https://sifted.eu/articles/starling-founder-anne-boden-plots-new-ai-powered-bank/",
-      "title": "Starling founder Anne Boden plots new AI-powered bank",
-      "publisher": "Sifted",
-      "jurisdiction": "auto",
-      "summary": "",
-      "at": "2026-11-15T16:33:09.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Prominent fintech founder building a new AI-powered banking venture.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-16T06:45:12.317Z"
-    },
-    {
-      "link": "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124",
-      "title": "Breaking: Woolworths says it has emergency court order as stolen data allegedly shared online",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "Woolworths has obtained an emergency court order to stop people accessing its stolen data, it told the ABC, amid claims the data of millions of customers had been published on the open web.",
-      "at": "2026-12-16T09:20:41.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Emergency court order obtained following major leak of millions of customers' stolen data online.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-16T10:02:59.994Z"
     },
     {
       "link": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
@@ -323,5 +281,5 @@
       "queuedAt": "2026-12-23T05:32:39.253Z"
     }
   ],
-  "updated": "2026-12-23T05:32:39.254Z"
+  "updated": "2026-12-23T16:03:19.577Z"
 }
