@@ -169,6 +169,20 @@
       "queuedAt": "2026-12-22T11:18:00.152Z"
     },
     {
+      "link": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra utm_source=finextrafeed",
+      "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
+      "publisher": "Finextra",
+      "jurisdiction": "auto",
+      "summary": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
+      "at": "2026-12-23T16:23:00.000Z",
+      "score": 2,
+      "corroboration": 0,
+      "why": "Major fintech partnership exploring a won-backed stablecoin with potential payments impact.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-23T19:40:11.303Z"
+    },
+    {
       "link": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
       "title": "Consumers see red as power networks get green light for 'EV charger tax'",
       "publisher": "ABC News",
@@ -281,5 +295,5 @@
       "queuedAt": "2026-12-23T05:32:39.253Z"
     }
   ],
-  "updated": "2026-12-23T16:03:19.577Z"
+  "updated": "2026-12-23T19:40:11.303Z"
 }
