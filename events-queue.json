@@ -99,20 +99,6 @@
       "queuedAt": "2026-12-21T21:34:20.810Z"
     },
     {
-      "link": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "European Parliament approves new payment rules to protect against fraud",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "On Tuesday, Parliament approved updated payment services rules to increase competition and protect consumers better against fraud, hidden fees and data breaches.",
-      "at": "2026-12-15T19:56:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "New statutory EU payment rules approved to curb fraud and hidden fees.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-16T03:56:00.589Z"
-    },
-    {
       "link": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "MetLife confirms data breach",
       "publisher": "Finextra",
@@ -321,7 +307,21 @@
       "urgency": "high",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-22T11:18:00.152Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-23/wa-government-to-buy-back-regional-freight-rail-network/107531954",
+      "title": "WA to buy back multi-billion-dollar freight rail network from private hands",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "Deputy Premier Rita Saffioti announces the government will return the 5,500-kilometre network, crucial for transporting grain and other resources, to public ownership.",
+      "at": "2026-12-23T05:00:09.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Major government policy reversal to buy back a multi-billion-dollar privatised rail network into public hands.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-23T05:32:39.253Z"
     }
   ],
-  "updated": "2026-12-23T02:45:56.395Z"
+  "updated": "2026-12-23T05:32:39.254Z"
 }
