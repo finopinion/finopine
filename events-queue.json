@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "link": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+      "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
+      "publisher": "Bank of England",
+      "jurisdiction": "uk",
+      "summary": "The Prudential Regulation Authority (PRA) has today published the results of its 2026 Dynamic General Insurance Stress Test (DyGIST)",
+      "at": "2026-11-23T10:00:00.000Z",
+      "score": 10,
+      "corroboration": 1,
+      "why": "deterministic: corroborated across feeds",
+      "urgency": "medium",
+      "judgedBy": "deterministic",
+      "queuedAt": "2026-12-24T15:52:43.100Z"
+    },
+    {
       "link": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
       "title": "Cyber resilience guidance consultation and AI and quantum effective practices",
       "publisher": "Bank of England",
@@ -85,20 +99,6 @@
       "queuedAt": "2026-12-21T21:34:20.810Z"
     },
     {
-      "link": "https://www.finextra.com/newsarticle/48911/robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "Robinhood files for OCC national trust bank charter in crypto custody move",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "Trading app Robinhood is the latest fintech to file an application with the US ​Office of the Comptroller of ‌the Currency to establish a national trust bank.",
-      "at": "2026-12-17T14:21:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Major fintech formally applying for a federal OCC trust bank charter for crypto custody.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-17T15:22:05.983Z"
-    },
-    {
       "link": "https://www.finextra.com/newsarticle/48913/revolut-launches-credit-cards-in-the-uk?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "Revolut launches credit cards in the UK",
       "publisher": "Finextra",
@@ -167,48 +167,6 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-23T19:40:11.303Z"
-    },
-    {
-      "link": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
-      "title": "Consumers see red as power networks get green light for 'EV charger tax'",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "A key energy regulator has ruled in favour of letting poles-and-wires companies charge all households for EV chargers whether they drive one or not.",
-      "at": "2026-12-17T04:12:14.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "New regulatory determination shifting EV network costs onto all household energy bills.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-17T05:24:50.647Z"
-    },
-    {
-      "link": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
-      "title": "Breaking: David Jones's receivers to close more Australian stores",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "After already announcing 19 of its 38 stores would close, David Jones is now going to shutter more of its department stores across Australia.",
-      "at": "2026-12-17T03:52:52.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Significant escalation of store closures by receivers managing a major national retailer.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-17T05:24:50.647Z"
-    },
-    {
-      "link": "https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778",
-      "title": "Chinese state-owned grain company fined for illegal Australian wheat trading",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "Chinese food company COFCO has been fined $15 million by the Federal Court for Australian wheat market manipulation in 2022.",
-      "at": "2026-12-17T05:34:49.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Significant court enforcement action against a major firm for commodity market manipulation.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-17T12:44:28.017Z"
     },
     {
       "link": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
@@ -309,5 +267,5 @@
       "queuedAt": "2026-12-24T02:58:24.795Z"
     }
   ],
-  "updated": "2026-12-24T02:58:24.795Z"
+  "updated": "2026-12-24T15:52:43.100Z"
 }
