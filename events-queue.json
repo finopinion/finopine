@@ -293,7 +293,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-24T00:04:07.004Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346",
+      "title": "US says trade truce with China extended for six months",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.",
+      "at": "2026-12-24T01:50:10.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Official six-month trade truce extension between major economies impacts global macroeconomic outlook.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-24T02:58:24.795Z"
     }
   ],
-  "updated": "2026-12-24T00:04:07.004Z"
+  "updated": "2026-12-24T02:58:24.795Z"
 }
