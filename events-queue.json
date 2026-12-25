@@ -71,34 +71,6 @@
       "queuedAt": "2026-12-21T21:34:20.810Z"
     },
     {
-      "link": "https://www.finextra.com/newsarticle/48918/fca-fines-equifax-for-failing-to-protect-consumer-credit-data?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "FCA fines Equifax for failing to protect consumer credit data",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "The UK&#39;s Financial Conduct Authority has fined Equifax &#163;781,000 after it gave an unregulated overseas firm access to UK consumers’ data.",
-      "at": "2026-12-18T15:32:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "FCA enforcement action against major credit agency over consumer data protection failures.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-18T18:17:00.155Z"
-    },
-    {
-      "link": "https://www.finextra.com/newsarticle/48917/block-agrees-964m-settlement-over-cash-app-aml-failures?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "Block agrees $964m settlement over Cash App AML failures",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "Block has agreed a $964 million settlement with the US Department of Justice over allegations that its Cash App payments service violated the Bank Secrecy Act by willfully failing to maintain an effective anti-money laundering programme.",
-      "at": "2026-12-18T15:18:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Major $964 million DOJ settlement against prominent fintech for Bank Secrecy Act AML failures.",
-      "urgency": "high",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-18T18:17:00.155Z"
-    },
-    {
       "link": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "MoonPay launches MoonPay Cards, offering stablecoin payments",
       "publisher": "Finextra",
@@ -225,5 +197,5 @@
       "queuedAt": "2026-12-24T23:59:51.885Z"
     }
   ],
-  "updated": "2026-12-25T15:59:54.274Z"
+  "updated": "2026-12-25T19:24:34.124Z"
 }
