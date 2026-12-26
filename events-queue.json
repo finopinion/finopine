@@ -223,7 +223,35 @@
       "urgency": "low",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-26T05:21:21.819Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944",
+      "title": "Electrolux says credit card-skimming code affected websites since September",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "Appliance company Electrolux Group says malicious code designed to steal customers' credit card details affected five of its websites for almost four months.",
+      "at": "2026-12-26T05:45:50.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Major undetected credit card skimming breach active on retail websites for nearly four months.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-26T12:44:36.211Z"
+    },
+    {
+      "link": "https://thefintechtimes.com/regulation/difc-enacts-updated-data-protection-rules-ai-systems",
+      "title": "DIFC enacts updated data protection rules for AI systems",
+      "publisher": "The Fintech Times",
+      "jurisdiction": "auto",
+      "summary": "span DIFC enacts updated data protection rules for AI systems /span span span ai_editor /span /span span time datetime=\"2026-12-23T05:24:46+00:00\" title=\"Wednesday, 23 December 2026 - 05:24\" Wed, 23 Dec 2026 - 05:24 /time /span",
+      "at": "2026-12-26T09:02:02.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "New data protection regulations enacted by DIFC specifically covering AI systems.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-26T12:44:36.211Z"
     }
   ],
-  "updated": "2026-12-26T05:21:21.819Z"
+  "updated": "2026-12-26T12:44:36.212Z"
 }
