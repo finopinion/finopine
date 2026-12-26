@@ -57,6 +57,20 @@
       "queuedAt": "2026-12-22T19:01:03.396Z"
     },
     {
+      "link": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
+      "title": "Regulators implement growth-friendly securitisation reforms",
+      "publisher": "Bank of England",
+      "jurisdiction": "uk",
+      "summary": "The Prudential Regulation Authority and Financial Conduct Authority have today published revised rules designed to support securitisation’s contribution to economic growth.",
+      "at": "2026-11-25T10:00:00.000Z",
+      "score": 6,
+      "corroboration": 0,
+      "why": "UK regulators published revised securitisation rules to support economic growth.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-26T05:21:21.818Z"
+    },
+    {
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "publisher": "US Federal Reserve",
@@ -195,7 +209,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-24T23:59:51.885Z"
+    },
+    {
+      "link": "https://thefintechtimes.com/banking/citi-wins-sama-licence-open-full-service-branch-saudi-arabia",
+      "title": "Citi wins SAMA licence to open full-service branch in Saudi Arabia",
+      "publisher": "The Fintech Times",
+      "jurisdiction": "auto",
+      "summary": "span Citi wins SAMA licence to open full-service branch in Saudi Arabia /span span span ai_editor /span /span span time datetime=\"2026-12-24T05:22:06+00:00\" title=\"Thursday, 24 December 2026 - 05:22\" Thu, 24 Dec 2026 - 05:22 /time /span",
+      "at": "2026-12-26T05:02:02.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Saudi Central Bank granted Citi a licence to open a full-service branch.",
+      "urgency": "low",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-26T05:21:21.819Z"
     }
   ],
-  "updated": "2026-12-25T19:24:34.124Z"
+  "updated": "2026-12-26T05:21:21.819Z"
 }
