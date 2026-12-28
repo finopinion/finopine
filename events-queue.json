@@ -15,20 +15,6 @@
       "queuedAt": "2026-12-24T15:52:43.100Z"
     },
     {
-      "link": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
-      "title": "Cyber resilience guidance consultation and AI and quantum effective practices",
-      "publisher": "Bank of England",
-      "jurisdiction": "uk",
-      "summary": "UK’s financial regulators are proposing a new guidance to help financial services firms prepare for and recover from cyber incidents as threats grow.",
-      "at": "2026-11-19T08:00:00.000Z",
-      "score": 6,
-      "corroboration": 0,
-      "why": "New regulatory consultation proposing cyber resilience and AI guidance for financial services firms.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-19T22:53:22.774Z"
-    },
-    {
       "link": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
       "title": "Bank of England statement: Persia International Bank Plc",
       "publisher": "Bank of England",
@@ -253,5 +239,5 @@
       "queuedAt": "2026-12-26T12:44:36.211Z"
     }
   ],
-  "updated": "2026-12-26T12:44:36.212Z"
+  "updated": "2026-12-28T02:19:23.789Z"
 }
