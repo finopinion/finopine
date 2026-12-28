@@ -57,20 +57,6 @@
       "queuedAt": "2026-12-26T05:21:21.818Z"
     },
     {
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "publisher": "US Federal Reserve",
-      "jurisdiction": "us",
-      "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "at": "2026-12-21T21:00:00.000Z",
-      "score": 5,
-      "corroboration": 0,
-      "why": "Fed maintains capital requirements for large banks at 2026 levels through 2027 pending final rules.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-21T21:34:20.810Z"
-    },
-    {
       "link": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "MoonPay launches MoonPay Cards, offering stablecoin payments",
       "publisher": "Finextra",
@@ -225,5 +211,5 @@
       "queuedAt": "2026-12-26T12:44:36.211Z"
     }
   ],
-  "updated": "2026-12-28T19:22:55.507Z"
+  "updated": "2026-12-28T23:30:14.403Z"
 }
