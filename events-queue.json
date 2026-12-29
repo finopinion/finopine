@@ -209,7 +209,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-26T12:44:36.211Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356",
+      "title": "Nathan Tinkler returns to coal industry, takes over mine with $315m debt",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "Former Newcastle mining magnate Nathan Tinkler is back in the coal bushiness following his shock takeover of an insolvent Hunter Valley mine.",
+      "at": "2026-12-29T03:58:43.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Shock takeover of an insolvent mine with $315m debt by former bankrupt magnate.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-29T04:21:56.634Z"
     }
   ],
-  "updated": "2026-12-28T23:30:14.403Z"
+  "updated": "2026-12-29T04:21:56.634Z"
 }
