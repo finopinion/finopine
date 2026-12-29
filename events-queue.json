@@ -43,6 +43,20 @@
       "queuedAt": "2026-12-26T05:21:21.818Z"
     },
     {
+      "link": "https://www.bankofengland.co.uk/news/2026/october/bank-of-england-sets-out-approach-to-tokenised-collateral-in-central-clearing",
+      "title": "Bank of England sets out approach to tokenised collateral in central clearing",
+      "publisher": "Bank of England",
+      "jurisdiction": "uk",
+      "summary": "The Bank of England has today launched a consultation supporting central counterparties (CCPs) acceptance of tokenised forms of eligible collateral.",
+      "at": "2026-10-29T10:00:00.000Z",
+      "score": 6,
+      "corroboration": 0,
+      "why": "New Bank of England consultation on rules for central counterparties accepting tokenised collateral.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-29T18:39:41.672Z"
+    },
+    {
       "link": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra utm_source=finextrafeed",
       "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
       "publisher": "Finextra",
@@ -169,5 +183,5 @@
       "queuedAt": "2026-12-29T04:21:56.634Z"
     }
   ],
-  "updated": "2026-12-29T16:47:26.015Z"
+  "updated": "2026-12-29T18:39:41.672Z"
 }
