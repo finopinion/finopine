@@ -43,20 +43,6 @@
       "queuedAt": "2026-12-29T18:39:41.672Z"
     },
     {
-      "link": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra utm_source=finextrafeed",
-      "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
-      "publisher": "Finextra",
-      "jurisdiction": "auto",
-      "summary": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
-      "at": "2026-12-23T16:23:00.000Z",
-      "score": 2,
-      "corroboration": 0,
-      "why": "Major fintech partnership exploring a won-backed stablecoin with potential payments impact.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-23T19:40:11.303Z"
-    },
-    {
       "link": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
       "title": "MoneyGram fined $5M over cyberattack",
       "publisher": "Banking Dive",
@@ -169,5 +155,5 @@
       "queuedAt": "2026-12-30T16:35:46.593Z"
     }
   ],
-  "updated": "2026-12-30T16:35:46.593Z"
+  "updated": "2026-12-30T20:23:35.134Z"
 }
