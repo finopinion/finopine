@@ -57,20 +57,6 @@
       "queuedAt": "2026-12-23T19:40:11.303Z"
     },
     {
-      "link": "https://www.abc.net.au/news/2026-12-23/wa-government-to-buy-back-regional-freight-rail-network/107531954",
-      "title": "WA to buy back multi-billion-dollar freight rail network from private hands",
-      "publisher": "ABC News",
-      "jurisdiction": "au",
-      "summary": "Deputy Premier Rita Saffioti announces the government will return the 5,500-kilometre network, crucial for transporting grain and other resources, to public ownership.",
-      "at": "2026-12-23T05:00:09.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Major government policy reversal to buy back a multi-billion-dollar privatised rail network into public hands.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-23T05:32:39.253Z"
-    },
-    {
       "link": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
       "title": "MoneyGram fined $5M over cyberattack",
       "publisher": "Banking Dive",
@@ -167,7 +153,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-29T04:21:56.634Z"
+    },
+    {
+      "link": "https://thefintechtimes.com/crypto-digital-assets/onyze-wins-mica-authorisation-supply-digital-asset-infrastructure",
+      "title": "ONYZE wins MiCA authorisation to supply digital asset infrastructure",
+      "publisher": "The Fintech Times",
+      "jurisdiction": "auto",
+      "summary": "span ONYZE wins MiCA authorisation to supply digital asset infrastructure /span span span ai_editor /span /span span time datetime=\"2026-12-17T05:30:29+00:00\" title=\"Thursday, 17 December 2026 - 05:30\" Thu, 17 Dec 2026 - 05:30 /time /span",
+      "at": "2026-12-30T14:47:03.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Fintech provider secures regulatory authorisation under the EU's new Markets in Crypto-Assets framework.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-30T16:35:46.593Z"
     }
   ],
-  "updated": "2026-12-30T02:55:35.758Z"
+  "updated": "2026-12-30T16:35:46.593Z"
 }
