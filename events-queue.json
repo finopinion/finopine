@@ -43,6 +43,20 @@
       "queuedAt": "2026-12-29T18:39:41.672Z"
     },
     {
+      "link": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+      "title": "Bank of England statement: Bank Sepah International Plc",
+      "publisher": "Bank of England",
+      "jurisdiction": "uk",
+      "summary": "Statement from the Bank of England on Bank Sepah International Plc",
+      "at": "2026-11-30T09:30:00.000Z",
+      "score": 6,
+      "corroboration": 0,
+      "why": "Ad hoc central bank statement regarding regulatory or supervisory action on a specific bank.",
+      "urgency": "medium",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-30T21:57:37.897Z"
+    },
+    {
       "link": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
       "title": "MoneyGram fined $5M over cyberattack",
       "publisher": "Banking Dive",
@@ -155,5 +169,5 @@
       "queuedAt": "2026-12-30T16:35:46.593Z"
     }
   ],
-  "updated": "2026-12-30T20:23:35.134Z"
+  "updated": "2026-12-30T21:57:37.897Z"
 }
