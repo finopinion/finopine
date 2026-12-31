@@ -57,20 +57,6 @@
       "queuedAt": "2026-12-30T21:57:37.897Z"
     },
     {
-      "link": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
-      "title": "MoneyGram fined $5M over cyberattack",
-      "publisher": "Banking Dive",
-      "jurisdiction": "us",
-      "summary": "figure div img src=\"https://imgproxy.divecdn.com/Wi0cUWf_DpQ_TtuUtvrKfiC8RSch1sQT8vwGD3zJeOw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzUzNTg5MzM0LmpwZw==.webp\"/ /div /figure p The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information. /p",
-      "at": "2026-12-23T16:25:46.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Enforcement action against major payments firm over cyberattack.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-24T00:04:07.004Z"
-    },
-    {
       "link": "https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346",
       "title": "US says trade truce with China extended for six months",
       "publisher": "ABC News",
@@ -167,7 +153,21 @@
       "urgency": "medium",
       "judgedBy": "gemini",
       "queuedAt": "2026-12-30T16:35:46.593Z"
+    },
+    {
+      "link": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+      "title": "Woolworths reveals $1 billion cost of cyber attack",
+      "publisher": "ABC News",
+      "jurisdiction": "au",
+      "summary": "The company says it has so far been negatively impacted by about $1 billion due to the attack, in a statement to the ASX.",
+      "at": "2026-12-31T01:39:03.000Z",
+      "score": 1,
+      "corroboration": 0,
+      "why": "Unexpected ASX disclosure revealing a $1 billion cost impact from a cyber attack.",
+      "urgency": "high",
+      "judgedBy": "gemini",
+      "queuedAt": "2026-12-31T02:25:37.465Z"
     }
   ],
-  "updated": "2026-12-30T21:57:37.897Z"
+  "updated": "2026-12-31T02:25:37.465Z"
 }
