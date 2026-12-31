@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "link": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-      "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
-      "publisher": "Bank of England",
-      "jurisdiction": "uk",
-      "summary": "The Prudential Regulation Authority (PRA) has today published the results of its 2026 Dynamic General Insurance Stress Test (DyGIST)",
-      "at": "2026-11-23T10:00:00.000Z",
-      "score": 10,
-      "corroboration": 1,
-      "why": "deterministic: corroborated across feeds",
-      "urgency": "medium",
-      "judgedBy": "deterministic",
-      "queuedAt": "2026-12-24T15:52:43.100Z"
-    },
-    {
       "link": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
       "title": "Regulators implement growth-friendly securitisation reforms",
       "publisher": "Bank of England",
@@ -169,5 +155,5 @@
       "queuedAt": "2026-12-31T10:27:09.268Z"
     }
   ],
-  "updated": "2026-12-31T10:27:09.268Z"
+  "updated": "2026-12-31T16:43:06.860Z"
 }
