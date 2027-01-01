@@ -43,20 +43,6 @@
       "queuedAt": "2026-12-30T21:57:37.897Z"
     },
     {
-      "link": "https://sifted.eu/articles/starling-veteran-to-take-over-as-ceo/",
-      "title": "Exclusive: Starling veteran to take over as CEO",
-      "publisher": "Sifted",
-      "jurisdiction": "auto",
-      "summary": "",
-      "at": "2026-11-24T13:57:46.000Z",
-      "score": 1,
-      "corroboration": 0,
-      "why": "Exclusive news of a new CEO appointment at major challenger bank Starling.",
-      "urgency": "medium",
-      "judgedBy": "gemini",
-      "queuedAt": "2026-12-24T23:59:51.885Z"
-    },
-    {
       "link": "https://thefintechtimes.com/banking/citi-wins-sama-licence-open-full-service-branch-saudi-arabia",
       "title": "Citi wins SAMA licence to open full-service branch in Saudi Arabia",
       "publisher": "The Fintech Times",
@@ -155,5 +141,5 @@
       "queuedAt": "2026-12-31T10:27:09.268Z"
     }
   ],
-  "updated": "2026-12-31T20:40:01.050Z"
+  "updated": "2027-01-01T03:07:23.683Z"
 }
